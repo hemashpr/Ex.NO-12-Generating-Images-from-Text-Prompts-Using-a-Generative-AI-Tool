@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="900" viewBox="0 0 1500 900">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071b3b"/><stop offset="1" stop-color="#241447"/></linearGradient>
+ <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#102e58"/><stop offset="1" stop-color="#07152d"/></linearGradient>
+ <linearGradient id="warm" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffb36b"/><stop offset="1" stop-color="#6b2d68"/></linearGradient>
+</defs>
+<rect width="1500" height="900" fill="url(#bg)"/>
+<text x="70" y="78" fill="#f8fafc" font-family="Arial,sans-serif" font-size="38" font-weight="700">TEXT-TO-IMAGE PROMPT EXPERIMENT</text>
+<text x="70" y="120" fill="#a9c6e9" font-family="Arial,sans-serif" font-size="22">Same subject • revised prompt • different style keywords</text>
+<!-- panel 1 -->
+<rect x="60" y="165" width="440" height="590" rx="24" fill="url(#panel)" stroke="#3a78bb" stroke-width="3"/>
+<text x="90" y="215" fill="#7dd3fc" font-family="Arial,sans-serif" font-size="24" font-weight="700">01  FIRST PROMPT</text>
+<rect x="90" y="245" width="380" height="300" rx="16" fill="#0b2446"/>
+<path d="M90 490 L190 380 L275 450 L360 340 L470 450 L470 545 L90 545 Z" fill="#153f70"/>
+<path d="M90 515 L220 435 L330 500 L420 420 L470 470 L470 545 L90 545 Z" fill="#1d5b91"/>
+<circle cx="280" cy="355" r="72" fill="none" stroke="#39d0ff" stroke-width="4"/>
+<ellipse cx="280" cy="355" rx="105" ry="32" fill="none" stroke="#39d0ff" stroke-width="2" transform="rotate(-20 280 355)"/>
+<path d="M280 280 V430 M205 355 H355" stroke="#39d0ff" stroke-width="2"/>
+<rect x="135" y="455" width="42" height="56" rx="8" fill="#7dd3fc"/><rect x="190" y="455" width="42" height="56" rx="8" fill="#7dd3fc"/><rect x="245" y="455" width="42" height="56" rx="8" fill="#7dd3fc"/>
+<rect x="300" y="455" width="42" height="56" rx="8" fill="#7dd3fc"/><rect x="355" y="455" width="42" height="56" rx="8" fill="#7dd3fc"/>
+<text x="90" y="595" fill="#e2e8f0" font-family="Arial,sans-serif" font-size="20" font-weight="700">Prompt</text>
+<text x="90" y="630" fill="#c5d8ef" font-family="Arial,sans-serif" font-size="18">A futuristic classroom with</text>
+<text x="90" y="658" fill="#c5d8ef" font-family="Arial,sans-serif" font-size="18">students using AI robots,</text>
+<text x="90" y="686" fill="#c5d8ef" font-family="Arial,sans-serif" font-size="18">digital art style.</text>
+<!-- panel 2 -->
+<rect x="530" y="165" width="440" height="590" rx="24" fill="url(#panel)" stroke="#3a78bb" stroke-width="3"/>
+<text x="560" y="215" fill="#7dd3fc" font-family="Arial,sans-serif" font-size="24" font-weight="700">02  REFINED PROMPT</text>
+<rect x="560" y="245" width="380" height="300" rx="16" fill="url(#warm)"/>
+<path d="M560 410 L660 320 L745 390 L830 290 L940 400 L940 545 L560 545 Z" fill="#384d82"/>
+<path d="M560 455 L675 390 L790 460 L880 370 L940 420 L940 545 L560 545 Z" fill="#1e416b"/>
+<circle cx="750" cy="350" r="70" fill="none" stroke="#68e0ff" stroke-width="4"/>
+<ellipse cx="750" cy="350" rx="110" ry="32" fill="none" stroke="#68e0ff" stroke-width="2" transform="rotate(-20 750 350)"/>
+<path d="M750 280 V420 M680 350 H820" stroke="#68e0ff" stroke-width="2"/>
+<g fill="#fbbf24"><circle cx="640" cy="480" r="18"/><circle cx="690" cy="480" r="18"/><circle cx="740" cy="480" r="18"/><circle cx="790" cy="480" r="18"/><circle cx="840" cy="480" r="18/></g>
+<text x="560" y="595" fill="#e2e8f0" font-family="Arial,sans-serif" font-size="20" font-weight="700">Prompt</text>
+<text x="560" y="630" fill="#c5d8ef" font-family="Arial,sans-serif" font-size="18">Vibrant digital art, warm</text>
+<text x="560" y="658" fill="#c5d8ef" font-family="Arial,sans-serif" font-size="18">lighting, wide-angle view,</text>
+<text x="560" y="686" fill="#c5d8ef" font-family="Arial,sans-serif" font-size="18">glowing AI learning displays.</text>
+<!-- panel 3 -->
+<rect x="1000" y="165" width="440" height="590" rx="24" fill="url(#panel)" stroke="#3a78bb" stroke-width="3"/>
+<text x="1030" y="215" fill="#7dd3fc" font-family="Arial,sans-serif" font-size="24" font-weight="700">03  STYLE COMPARISON</text>
+<rect x="1030" y="245" width="380" height="300" rx="16" fill="#162d4b"/>
+<path d="M1030 460 L1120 355 L1200 425 L1300 315 L1410 430 L1410 545 L1030 545 Z" fill="#6b4b72"/>
+<path d="M1030 490 L1140 420 L1230 475 L1350 390 L1410 450 L1410 545 L1030 545 Z" fill="#1d6a8b"/>
+<circle cx="1220" cy="350" r="70" fill="none" stroke="#ffd18a" stroke-width="5"/>
+<ellipse cx="1220" cy="350" rx="110" ry="32" fill="none" stroke="#ffd18a" stroke-width="2" transform="rotate(-20 1220 350)"/>
+<path d="M1220 280 V420 M1150 350 H1290" stroke="#ffd18a" stroke-width="2"/>
+<path d="M1080 510 L1120 470 L1160 510 L1200 470 L1240 510 L1280 470 L1320 510 L1360 470" fill="none" stroke="#f4c27a" stroke-width="8"/>
+<text x="1030" y="595" fill="#e2e8f0" font-family="Arial,sans-serif" font-size="20" font-weight="700">Style keywords tested</text>
+<text x="1030" y="630" fill="#c5d8ef" font-family="Arial,sans-serif" font-size="18">Oil painting • cartoon</text>
+<text x="1030" y="658" fill="#c5d8ef" font-family="Arial,sans-serif" font-size="18">Photorealistic • digital art</text>
+<text x="1030" y="686" fill="#c5d8ef" font-family="Arial,sans-serif" font-size="18">Compare style while keeping</text>
+<text x="1030" y="714" fill="#c5d8ef" font-family="Arial,sans-serif" font-size="18">the subject consistent.</text>
+<text x="60" y="825" fill="#a9c6e9" font-family="Arial,sans-serif" font-size="20">Illustrative experiment output board. It demonstrates prompt refinement and style comparison, not screenshots from a specific commercial generator.</text>
+</svg>
