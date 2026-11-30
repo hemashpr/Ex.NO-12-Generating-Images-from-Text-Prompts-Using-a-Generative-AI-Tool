@@ -31,7 +31,7 @@
 <circle cx="750" cy="350" r="70" fill="none" stroke="#68e0ff" stroke-width="4"/>
 <ellipse cx="750" cy="350" rx="110" ry="32" fill="none" stroke="#68e0ff" stroke-width="2" transform="rotate(-20 750 350)"/>
 <path d="M750 280 V420 M680 350 H820" stroke="#68e0ff" stroke-width="2"/>
-<g fill="#fbbf24"><circle cx="640" cy="480" r="18"/><circle cx="690" cy="480" r="18"/><circle cx="740" cy="480" r="18"/><circle cx="790" cy="480" r="18"/><circle cx="840" cy="480" r="18/></g>
+<g fill="#fbbf24"><circle cx="640" cy="480" r="18"/><circle cx="690" cy="480" r="18"/><circle cx="740" cy="480" r="18"/><circle cx="790" cy="480" r="18"/><circle cx="840" cy="480" r="18"/></g>
 <text x="560" y="595" fill="#e2e8f0" font-family="Arial,sans-serif" font-size="20" font-weight="700">Prompt</text>
 <text x="560" y="630" fill="#c5d8ef" font-family="Arial,sans-serif" font-size="18">Vibrant digital art, warm</text>
 <text x="560" y="658" fill="#c5d8ef" font-family="Arial,sans-serif" font-size="18">lighting, wide-angle view,</text>
